@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+    font-family: "Funnel Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.main-bg{
+    background-image: url('../src/assets/images/fullBg.png');
+}
+
+.footer-bg{
+    background-image: url('../src/assets/images/emptyBg.png');
+}
